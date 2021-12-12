@@ -1,3 +1,4 @@
+## Book - <Accuracy and Stability of Numerical Algorithms>, Nicholas J. Higham, 2002
 ### Chapter 2: Floating Point Arithmetic
 
 (1) rounding versus chopping: rounding - to the nearest; chopping - to the nearest but satisfy |fl(x)| <= |x|; 
