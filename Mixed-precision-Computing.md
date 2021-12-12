@@ -1,6 +1,7 @@
 - [Reading Notes](#reading-notes)
   * [Accuracy and Stability of Numerical Algorithms, Nicholas J. Higham](#accuracy-and-stability-of-numerical-algorithms--nicholas-j-higham)
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 ### Chapter 2: Floating Point Arithmetic
 
 (1) rounding versus chopping: rounding - to the nearest; chopping - to the nearest but satisfy |fl(x)| <= |x|; 
