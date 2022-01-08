@@ -12,4 +12,4 @@ $$("x_{k+1} = x_k - \frac{f(x_k)}{f^'(x_k)} = x_k - \frac{a-1/x_k}{x^{-2}_k} = x
 
 ## Chapter 9: LU Factorization and Linear Equations
 
-**Theorem 9.9**(Wilkinson) Let $\bm{A} \in \C^{n times n}$ be nonsingular. If A is 
+**Theorem 9.9**(Wilkinson) Let $\boldsymbol{A} \in \C^{n times n}$ be nonsingular. If A is 
