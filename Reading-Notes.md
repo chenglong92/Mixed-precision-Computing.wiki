@@ -12,4 +12,4 @@ $$("x_{k+1} = x_k - \frac{f(x_k)}{f^'(x_k)} = x_k - \frac{a-1/x_k}{x^{-2}_k} = x
 
 ## Chapter 9: LU Factorization and Linear Equations
 
-**Theorem 9.9**(Wilkinson) _Let $\pmb{A} \in \mathbb{C}^{n \times n}$ be nonsingular. If $\pmb{A}$ is diagonally dominant by rows or columns then $\pmb{A}$ has a LU factorization without pivoting and the growth factor $\rho_n \leq 2$. If $\pmb{A}$ is diagonally dominant by columns then $|l_{ij}| \leq 1$ for all $i$ and $j$ in the LU factorization without pivoting (hence GEPP does not require any row interchanges). _
+**Theorem 9.9**(Wilkinson) Let $\pmb{A} \in \mathbb{C}^{n \times n}$ be nonsingular. If $\pmb{A}$ is diagonally dominant by rows or columns then $\pmb{A}$ has a LU factorization without pivoting and the growth factor $\rho_n \leq 2$. If $\pmb{A}$ is diagonally dominant by columns then $|l_{ij}| \leq 1$ for all $i$ and $j$ in the LU factorization without pivoting (hence GEPP does not require any row interchanges). 
