@@ -9,3 +9,7 @@
 
 (4) In IA-64 architectures, use Newton-based approach to calculate the division. For example, Newton-method for solving $("f(x) = a - \frac{1}{x} = 0")$, then we can get $1/a$ which represents the division operation. 
 $$("x_{k+1} = x_k - \frac{f(x_k)}{f^'(x_k)} = x_k - \frac{a-1/x_k}{x^{-2}_k} = x_k + (1 - x_k a)x_k,")$$
+
+## Chapter 9: LU Factorization and Linear Equations
+
+**Theorem 9.9**(Wilkinson) Let A 
